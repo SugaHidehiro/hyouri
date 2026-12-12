@@ -1,10 +1,10 @@
 # hyouri
 
-[![紹介動画（42秒）](docs/video-poster.png)](docs/hyouri-intro.mp4)
+[![紹介動画（42秒）](docs/video-poster.png)](https://sugahidehiro.github.io/hyouri/hyouri-intro.mp4)
 
 いいことは戒めて、悪いことはポジティブにしてくれる日記アプリです。P2HACKS 2026 闇ハッカソン（お題「！」）で作りました。
 
-- 紹介動画（42秒、音なし）：[docs/hyouri-intro.mp4](docs/hyouri-intro.mp4)
+- 紹介動画（42秒、音なし）：[ブラウザで再生する](https://sugahidehiro.github.io/hyouri/hyouri-intro.mp4)
 - 紹介資料（PDF）：[docs/hyouri-slides.pdf](docs/hyouri-slides.pdf)
 
 ## 使い方
