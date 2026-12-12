@@ -2,7 +2,9 @@
 
 [![紹介動画（42秒）](docs/video-poster.png)](https://sugahidehiro.github.io/hyouri/hyouri-intro.mp4)
 
-いいことは戒めて、悪いことはポジティブにしてくれる日記アプリです。P2HACKS 2026 闇ハッカソン（お題「！」）で作りました。
+いいことは戒めて、悪いことはポジティブにしてくれる日記アプリです。
+
+P2HACKS 2026 にはエントリーせず、同じお題で勝手に作る「闇ハッカソン」として作りました。お題は「！」です。プログラムでは「!」は否定（NOT）を表すので、そこから、書いた日記を裏返して返すアプリを考えました。
 
 - 紹介動画（42秒、音なし）：[ブラウザで再生する](https://sugahidehiro.github.io/hyouri/hyouri-intro.mp4)
 - 紹介資料（PDF）：[docs/hyouri-slides.pdf](docs/hyouri-slides.pdf)
