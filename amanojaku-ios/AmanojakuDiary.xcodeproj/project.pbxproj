@@ -1,0 +1,813 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		074F528FCB57EFCA864D7C55 /* Newsreader-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3CC3F138B7E9B0E89A3D3E00 /* Newsreader-Variable.ttf */; };
+		095E4CA993946F90B942FFD5 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F486020A79435E550AAE8DAF /* RootView.swift */; };
+		0C39E3EBA34344FA92D4A015 /* Entry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A8D0A0E644EAA8AA9FEC534 /* Entry.swift */; };
+		1228213A449919C112950B32 /* HyouriWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C19962B43262BB757FD9C31 /* HyouriWidgetBundle.swift */; };
+		15ECEB03ED4840CA8944CC5F /* DiaryJourneyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2219316965D190B8021429F0 /* DiaryJourneyTests.swift */; };
+		17A3F188B0F42EF9441E6A01 /* OnDeviceReply.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4357E913FF9563B0571FF631 /* OnDeviceReply.swift */; };
+		215C42C0C52D3CE25683F7A6 /* AmanojakuCore in Frameworks */ = {isa = PBXBuildFile; productRef = C649D5D49D7E46E9538693AF /* AmanojakuCore */; };
+		2348D86DD70A23832EF271A2 /* Newsreader-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3CC3F138B7E9B0E89A3D3E00 /* Newsreader-Variable.ttf */; };
+		28DCC97D7A8D86557D953B0C /* OFL-ShipporiMincho.txt in Resources */ = {isa = PBXBuildFile; fileRef = 44E242BB4BEC87F2DDB96A18 /* OFL-ShipporiMincho.txt */; };
+		3189935A6E568B0C06D6C9D7 /* OFL-Newsreader.txt in Resources */ = {isa = PBXBuildFile; fileRef = 469691483B2723A5CC6AEBC6 /* OFL-Newsreader.txt */; };
+		324176B68BD5849EEAC579F6 /* TodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8383B9006FF6CE43909AE2A /* TodayWidget.swift */; };
+		327A31799BD84A9BF5EC8E7E /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE60047C3820C65C7750B04 /* EntryDetailView.swift */; };
+		3CDAEA29A88ED535FD3F1230 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E16B18CE4915318D74DAACC /* SettingsView.swift */; };
+		3D204704452CEBE00EF259F2 /* DiffReveal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05962190439C6B624A0012A8 /* DiffReveal.swift */; };
+		4A429D8115EA63A044C86BA4 /* DemoDiaries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51FD0D4B118375022C3D76D3 /* DemoDiaries.swift */; };
+		4E5586A5D6994D2706DA6B64 /* DiaryDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A751314658FC60C49FF935D /* DiaryDesign.swift */; };
+		58EB05A093B2872FB89CAE34 /* MoodMarks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48E6CE2D561896FA38802D0C /* MoodMarks.swift */; };
+		5F9AF5422E13D8DD3B66EAA5 /* BouncyMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67F22640DB46BD5867C50D13 /* BouncyMark.swift */; };
+		6668E75D7D8E425F627BC28B /* ShipporiMincho-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 286E5F30C72F897ED95EF24F /* ShipporiMincho-Regular.ttf */; };
+		69F778001AAA7B70706B3D15 /* HyouriWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 9E57BD13F9BCDFD90FE2F748 /* HyouriWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6AC2091163F72D3EB82ACBCE /* AmanojakuDiaryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB6EC5DC4415849B2F9A6BD8 /* AmanojakuDiaryApp.swift */; };
+		713251EAAACD0F622E434C27 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = C0E13B81F95E68C3AEC2BF80 /* PrivacyInfo.xcprivacy */; };
+		72559330BAA4A8CC7F8F373C /* ShipporiMincho-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DE8CDAF100C3EE6517169037 /* ShipporiMincho-SemiBold.ttf */; };
+		7395AAB734A99C5FB9C2A029 /* MarkdownTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 230CE7376E14EA0AEEA123EB /* MarkdownTextEditor.swift */; };
+		7F909B52AB1F488CB0936E8A /* AmanojakuCore in Frameworks */ = {isa = PBXBuildFile; productRef = A7EECA15E2FCBF603D484F5A /* AmanojakuCore */; };
+		813EF61C21CEA63C124F091E /* TalkIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D5A5122AC223A654BB5CDB3 /* TalkIntent.swift */; };
+		82EC7F6887150ED4B57EE86E /* TalkIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D5A5122AC223A654BB5CDB3 /* TalkIntent.swift */; };
+		853D0270EA6E5641F1D470F7 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0F6FA297FE6AB7070FA3580 /* Keychain.swift */; };
+		85C2526B80FEC9D0D1081F7E /* EntryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19C410A55C7C6F83FD1E48D8 /* EntryEditorView.swift */; };
+		91BEC98885772F24F5DEA969 /* ShipporiMincho-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 286E5F30C72F897ED95EF24F /* ShipporiMincho-Regular.ttf */; };
+		952D7E0CEF8D205345C15E76 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 374C94BD01B2207304235759 /* NotificationService.swift */; };
+		9B0D14A55118117AD98F1BB9 /* OFL-ShipporiMincho.txt in Resources */ = {isa = PBXBuildFile; fileRef = 44E242BB4BEC87F2DDB96A18 /* OFL-ShipporiMincho.txt */; };
+		A2C6B81638433DCFC49E40B1 /* DiaryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F78BDFCAD4B02FBEE3E7E6 /* DiaryService.swift */; };
+		A7F74DAA610F0366862E8052 /* ShareCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923AB66420FCEA02EA5E4B0F /* ShareCard.swift */; };
+		B7CFF29EA62ECE21EA559BC0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 40CEECC50F3DD1B7F42F78C6 /* Assets.xcassets */; };
+		BA5E9EA9B0B2079AF627078E /* ShipporiMincho-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DE8CDAF100C3EE6517169037 /* ShipporiMincho-SemiBold.ttf */; };
+		C01E271D62668B3E71C90BE4 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43BCD969A8951E29EA9C57CF /* OnboardingView.swift */; };
+		C13EB751F8EF4C6DF9F10D44 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFCBAC9A972E8F35DB5D216D /* AppRouter.swift */; };
+		D179422129270A599641717E /* OFL-Newsreader.txt in Resources */ = {isa = PBXBuildFile; fileRef = 469691483B2723A5CC6AEBC6 /* OFL-Newsreader.txt */; };
+		E92A9BA1A2E9702E6F490D9B /* SupportLines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37F1A1FD808F5C97ADDF3FCC /* SupportLines.swift */; };
+		F81BD1E664FBC3314D21FA90 /* SpeechService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9353E22E8AC0E37473075BC /* SpeechService.swift */; };
+		FCCEEF3C527386BE111C5C4F /* DiaryDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A751314658FC60C49FF935D /* DiaryDesign.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		78CCBFA84854238214EB412E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E77F80058E41F3CB15652AE8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2F4254B0E04F9B6E8B162A65;
+			remoteInfo = HyouriWidget;
+		};
+		C99CB906CD75C51A8E7AF9BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E77F80058E41F3CB15652AE8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E5FFB69FC2F71AD6F0A6A17D;
+			remoteInfo = AmanojakuDiary;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		DF4A1D741C16B299FB7BB06B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				69F778001AAA7B70706B3D15 /* HyouriWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05962190439C6B624A0012A8 /* DiffReveal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiffReveal.swift; sourceTree = "<group>"; };
+		19C410A55C7C6F83FD1E48D8 /* EntryEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryEditorView.swift; sourceTree = "<group>"; };
+		2219316965D190B8021429F0 /* DiaryJourneyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryJourneyTests.swift; sourceTree = "<group>"; };
+		230CE7376E14EA0AEEA123EB /* MarkdownTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownTextEditor.swift; sourceTree = "<group>"; };
+		286E5F30C72F897ED95EF24F /* ShipporiMincho-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ShipporiMincho-Regular.ttf"; sourceTree = "<group>"; };
+		2A8D0A0E644EAA8AA9FEC534 /* Entry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Entry.swift; sourceTree = "<group>"; };
+		2D5A5122AC223A654BB5CDB3 /* TalkIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TalkIntent.swift; sourceTree = "<group>"; };
+		2E16B18CE4915318D74DAACC /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		374C94BD01B2207304235759 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		37F1A1FD808F5C97ADDF3FCC /* SupportLines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SupportLines.swift; sourceTree = "<group>"; };
+		3CC3F138B7E9B0E89A3D3E00 /* Newsreader-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Newsreader-Variable.ttf"; sourceTree = "<group>"; };
+		40CEECC50F3DD1B7F42F78C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		4356C87670B2380634C34681 /* AmanojakuCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = AmanojakuCore; path = Packages/AmanojakuCore; sourceTree = SOURCE_ROOT; };
+		4357E913FF9563B0571FF631 /* OnDeviceReply.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceReply.swift; sourceTree = "<group>"; };
+		43BCD969A8951E29EA9C57CF /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		44E242BB4BEC87F2DDB96A18 /* OFL-ShipporiMincho.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-ShipporiMincho.txt"; sourceTree = "<group>"; };
+		469691483B2723A5CC6AEBC6 /* OFL-Newsreader.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Newsreader.txt"; sourceTree = "<group>"; };
+		48E6CE2D561896FA38802D0C /* MoodMarks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodMarks.swift; sourceTree = "<group>"; };
+		51FD0D4B118375022C3D76D3 /* DemoDiaries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoDiaries.swift; sourceTree = "<group>"; };
+		67F22640DB46BD5867C50D13 /* BouncyMark.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BouncyMark.swift; sourceTree = "<group>"; };
+		6A751314658FC60C49FF935D /* DiaryDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryDesign.swift; sourceTree = "<group>"; };
+		81F78BDFCAD4B02FBEE3E7E6 /* DiaryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiaryService.swift; sourceTree = "<group>"; };
+		8F7112AB9E8BAFA7BE2CBD55 /* AmanojakuDiary.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AmanojakuDiary.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		923AB66420FCEA02EA5E4B0F /* ShareCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCard.swift; sourceTree = "<group>"; };
+		9C19962B43262BB757FD9C31 /* HyouriWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HyouriWidgetBundle.swift; sourceTree = "<group>"; };
+		9E57BD13F9BCDFD90FE2F748 /* HyouriWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HyouriWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0F6FA297FE6AB7070FA3580 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		B4B946D24DCDF332C5049F64 /* AmanojakuDiaryUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = AmanojakuDiaryUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8383B9006FF6CE43909AE2A /* TodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidget.swift; sourceTree = "<group>"; };
+		B9353E22E8AC0E37473075BC /* SpeechService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechService.swift; sourceTree = "<group>"; };
+		C0E13B81F95E68C3AEC2BF80 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		CBE60047C3820C65C7750B04 /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		DE8CDAF100C3EE6517169037 /* ShipporiMincho-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "ShipporiMincho-SemiBold.ttf"; sourceTree = "<group>"; };
+		F1180DB330C40E9085019902 /* HyouriWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HyouriWidget.entitlements; sourceTree = "<group>"; };
+		F486020A79435E550AAE8DAF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FB6EC5DC4415849B2F9A6BD8 /* AmanojakuDiaryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmanojakuDiaryApp.swift; sourceTree = "<group>"; };
+		FFCBAC9A972E8F35DB5D216D /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1AE82C46E0458ABA385F8CF3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				215C42C0C52D3CE25683F7A6 /* AmanojakuCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AE866715E01C3DA858A75561 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F909B52AB1F488CB0936E8A /* AmanojakuCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C371E17F9CD2501C6E721A6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F7112AB9E8BAFA7BE2CBD55 /* AmanojakuDiary.app */,
+				B4B946D24DCDF332C5049F64 /* AmanojakuDiaryUITests.xctest */,
+				9E57BD13F9BCDFD90FE2F748 /* HyouriWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		24A0D15450977E7814BD1165 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				3CC3F138B7E9B0E89A3D3E00 /* Newsreader-Variable.ttf */,
+				469691483B2723A5CC6AEBC6 /* OFL-Newsreader.txt */,
+				44E242BB4BEC87F2DDB96A18 /* OFL-ShipporiMincho.txt */,
+				286E5F30C72F897ED95EF24F /* ShipporiMincho-Regular.ttf */,
+				DE8CDAF100C3EE6517169037 /* ShipporiMincho-SemiBold.ttf */,
+			);
+			name = Fonts;
+			path = AmanojakuDiary/Resources/Fonts;
+			sourceTree = "<group>";
+		};
+		2BA7783F6387DA76BFC090AC = {
+			isa = PBXGroup;
+			children = (
+				862BEB9BEEB8B78B9A567CB8 /* AmanojakuDiary */,
+				F244723204CE78D076322885 /* AmanojakuDiaryUITests */,
+				24A0D15450977E7814BD1165 /* Fonts */,
+				8F22DC55060F6D89275C17EC /* HyouriWidget */,
+				2C5DEE2B30EF684E7750F8D0 /* Packages */,
+				DDBA41C9CD3143AF0E69E746 /* Resources */,
+				0C371E17F9CD2501C6E721A6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2C5DEE2B30EF684E7750F8D0 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				4356C87670B2380634C34681 /* AmanojakuCore */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		3502F7A563DB609BDD3BE2B8 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				05962190439C6B624A0012A8 /* DiffReveal.swift */,
+				CBE60047C3820C65C7750B04 /* EntryDetailView.swift */,
+				19C410A55C7C6F83FD1E48D8 /* EntryEditorView.swift */,
+				230CE7376E14EA0AEEA123EB /* MarkdownTextEditor.swift */,
+				48E6CE2D561896FA38802D0C /* MoodMarks.swift */,
+				43BCD969A8951E29EA9C57CF /* OnboardingView.swift */,
+				F486020A79435E550AAE8DAF /* RootView.swift */,
+				2E16B18CE4915318D74DAACC /* SettingsView.swift */,
+				923AB66420FCEA02EA5E4B0F /* ShareCard.swift */,
+				37F1A1FD808F5C97ADDF3FCC /* SupportLines.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		57EEF5D84A3A5F0C4A7FB7D0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2A8D0A0E644EAA8AA9FEC534 /* Entry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		7374EE67D7718A1E022B2858 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				67F22640DB46BD5867C50D13 /* BouncyMark.swift */,
+				6A751314658FC60C49FF935D /* DiaryDesign.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		862BEB9BEEB8B78B9A567CB8 /* AmanojakuDiary */ = {
+			isa = PBXGroup;
+			children = (
+				FB6EC5DC4415849B2F9A6BD8 /* AmanojakuDiaryApp.swift */,
+				40CEECC50F3DD1B7F42F78C6 /* Assets.xcassets */,
+				7374EE67D7718A1E022B2858 /* Design */,
+				57EEF5D84A3A5F0C4A7FB7D0 /* Models */,
+				CEBB1FCD4ED82E6B89F68297 /* Services */,
+				3502F7A563DB609BDD3BE2B8 /* Views */,
+			);
+			path = AmanojakuDiary;
+			sourceTree = "<group>";
+		};
+		8F22DC55060F6D89275C17EC /* HyouriWidget */ = {
+			isa = PBXGroup;
+			children = (
+				F1180DB330C40E9085019902 /* HyouriWidget.entitlements */,
+				9C19962B43262BB757FD9C31 /* HyouriWidgetBundle.swift */,
+				B8383B9006FF6CE43909AE2A /* TodayWidget.swift */,
+			);
+			path = HyouriWidget;
+			sourceTree = "<group>";
+		};
+		CEBB1FCD4ED82E6B89F68297 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				FFCBAC9A972E8F35DB5D216D /* AppRouter.swift */,
+				51FD0D4B118375022C3D76D3 /* DemoDiaries.swift */,
+				81F78BDFCAD4B02FBEE3E7E6 /* DiaryService.swift */,
+				A0F6FA297FE6AB7070FA3580 /* Keychain.swift */,
+				374C94BD01B2207304235759 /* NotificationService.swift */,
+				4357E913FF9563B0571FF631 /* OnDeviceReply.swift */,
+				B9353E22E8AC0E37473075BC /* SpeechService.swift */,
+				2D5A5122AC223A654BB5CDB3 /* TalkIntent.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DDBA41C9CD3143AF0E69E746 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C0E13B81F95E68C3AEC2BF80 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			path = AmanojakuDiary/Resources;
+			sourceTree = "<group>";
+		};
+		F244723204CE78D076322885 /* AmanojakuDiaryUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2219316965D190B8021429F0 /* DiaryJourneyTests.swift */,
+			);
+			path = AmanojakuDiaryUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2B8718B62CD8F74A0629093B /* AmanojakuDiaryUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CA042E171DD0309528565214 /* Build configuration list for PBXNativeTarget "AmanojakuDiaryUITests" */;
+			buildPhases = (
+				E9B4E16B8DADCB67686FAA46 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C9F8444622A092EA45C8A5C4 /* PBXTargetDependency */,
+			);
+			name = AmanojakuDiaryUITests;
+			packageProductDependencies = (
+			);
+			productName = AmanojakuDiaryUITests;
+			productReference = B4B946D24DCDF332C5049F64 /* AmanojakuDiaryUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		2F4254B0E04F9B6E8B162A65 /* HyouriWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04860607871004EEE343C2B3 /* Build configuration list for PBXNativeTarget "HyouriWidget" */;
+			buildPhases = (
+				0733C29D47BD18B8A467AB09 /* Sources */,
+				6264A5E22AFDD898D528D527 /* Resources */,
+				AE866715E01C3DA858A75561 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HyouriWidget;
+			packageProductDependencies = (
+				A7EECA15E2FCBF603D484F5A /* AmanojakuCore */,
+			);
+			productName = HyouriWidget;
+			productReference = 9E57BD13F9BCDFD90FE2F748 /* HyouriWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E5FFB69FC2F71AD6F0A6A17D /* AmanojakuDiary */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0D98E9940EDAC8C0E20A63E3 /* Build configuration list for PBXNativeTarget "AmanojakuDiary" */;
+			buildPhases = (
+				7EB7B83F6F8C021DFAD9E72D /* Sources */,
+				829BDFEC8E76480798352C6A /* Resources */,
+				1AE82C46E0458ABA385F8CF3 /* Frameworks */,
+				DF4A1D741C16B299FB7BB06B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E1351D76BC362DA5884AA7B /* PBXTargetDependency */,
+			);
+			name = AmanojakuDiary;
+			packageProductDependencies = (
+				C649D5D49D7E46E9538693AF /* AmanojakuCore */,
+			);
+			productName = AmanojakuDiary;
+			productReference = 8F7112AB9E8BAFA7BE2CBD55 /* AmanojakuDiary.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E77F80058E41F3CB15652AE8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2B8718B62CD8F74A0629093B = {
+						TestTargetID = E5FFB69FC2F71AD6F0A6A17D;
+					};
+					2F4254B0E04F9B6E8B162A65 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					E5FFB69FC2F71AD6F0A6A17D = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 5798DF63E61422D34A65FFFA /* Build configuration list for PBXProject "AmanojakuDiary" */;
+			developmentRegion = ja;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ja,
+			);
+			mainGroup = 2BA7783F6387DA76BFC090AC;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				623DE0DC93E92F1C0C47806F /* XCLocalSwiftPackageReference "Packages/AmanojakuCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 0C371E17F9CD2501C6E721A6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E5FFB69FC2F71AD6F0A6A17D /* AmanojakuDiary */,
+				2F4254B0E04F9B6E8B162A65 /* HyouriWidget */,
+				2B8718B62CD8F74A0629093B /* AmanojakuDiaryUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6264A5E22AFDD898D528D527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2348D86DD70A23832EF271A2 /* Newsreader-Variable.ttf in Resources */,
+				D179422129270A599641717E /* OFL-Newsreader.txt in Resources */,
+				28DCC97D7A8D86557D953B0C /* OFL-ShipporiMincho.txt in Resources */,
+				91BEC98885772F24F5DEA969 /* ShipporiMincho-Regular.ttf in Resources */,
+				72559330BAA4A8CC7F8F373C /* ShipporiMincho-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		829BDFEC8E76480798352C6A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7CFF29EA62ECE21EA559BC0 /* Assets.xcassets in Resources */,
+				074F528FCB57EFCA864D7C55 /* Newsreader-Variable.ttf in Resources */,
+				3189935A6E568B0C06D6C9D7 /* OFL-Newsreader.txt in Resources */,
+				9B0D14A55118117AD98F1BB9 /* OFL-ShipporiMincho.txt in Resources */,
+				713251EAAACD0F622E434C27 /* PrivacyInfo.xcprivacy in Resources */,
+				6668E75D7D8E425F627BC28B /* ShipporiMincho-Regular.ttf in Resources */,
+				BA5E9EA9B0B2079AF627078E /* ShipporiMincho-SemiBold.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0733C29D47BD18B8A467AB09 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4E5586A5D6994D2706DA6B64 /* DiaryDesign.swift in Sources */,
+				1228213A449919C112950B32 /* HyouriWidgetBundle.swift in Sources */,
+				813EF61C21CEA63C124F091E /* TalkIntent.swift in Sources */,
+				324176B68BD5849EEAC579F6 /* TodayWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7EB7B83F6F8C021DFAD9E72D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AC2091163F72D3EB82ACBCE /* AmanojakuDiaryApp.swift in Sources */,
+				C13EB751F8EF4C6DF9F10D44 /* AppRouter.swift in Sources */,
+				5F9AF5422E13D8DD3B66EAA5 /* BouncyMark.swift in Sources */,
+				4A429D8115EA63A044C86BA4 /* DemoDiaries.swift in Sources */,
+				FCCEEF3C527386BE111C5C4F /* DiaryDesign.swift in Sources */,
+				A2C6B81638433DCFC49E40B1 /* DiaryService.swift in Sources */,
+				3D204704452CEBE00EF259F2 /* DiffReveal.swift in Sources */,
+				0C39E3EBA34344FA92D4A015 /* Entry.swift in Sources */,
+				327A31799BD84A9BF5EC8E7E /* EntryDetailView.swift in Sources */,
+				85C2526B80FEC9D0D1081F7E /* EntryEditorView.swift in Sources */,
+				853D0270EA6E5641F1D470F7 /* Keychain.swift in Sources */,
+				7395AAB734A99C5FB9C2A029 /* MarkdownTextEditor.swift in Sources */,
+				58EB05A093B2872FB89CAE34 /* MoodMarks.swift in Sources */,
+				952D7E0CEF8D205345C15E76 /* NotificationService.swift in Sources */,
+				17A3F188B0F42EF9441E6A01 /* OnDeviceReply.swift in Sources */,
+				C01E271D62668B3E71C90BE4 /* OnboardingView.swift in Sources */,
+				095E4CA993946F90B942FFD5 /* RootView.swift in Sources */,
+				3CDAEA29A88ED535FD3F1230 /* SettingsView.swift in Sources */,
+				A7F74DAA610F0366862E8052 /* ShareCard.swift in Sources */,
+				F81BD1E664FBC3314D21FA90 /* SpeechService.swift in Sources */,
+				E92A9BA1A2E9702E6F490D9B /* SupportLines.swift in Sources */,
+				82EC7F6887150ED4B57EE86E /* TalkIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E9B4E16B8DADCB67686FAA46 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15ECEB03ED4840CA8944CC5F /* DiaryJourneyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E1351D76BC362DA5884AA7B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2F4254B0E04F9B6E8B162A65 /* HyouriWidget */;
+			targetProxy = 78CCBFA84854238214EB412E /* PBXContainerItemProxy */;
+		};
+		C9F8444622A092EA45C8A5C4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E5FFB69FC2F71AD6F0A6A17D /* AmanojakuDiary */;
+			targetProxy = C99CB906CD75C51A8E7AF9BE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		015A0CFAA2EAD4FA8F371C2D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AmanojakuDiary/Resources/AmanojakuDiary.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AmanojakuDiary/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = hyouri;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "話したことを日記に書くため、マイクを使います。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "話したことを端末上で文字にするため、音声認識を使います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		3F60A88EEFE75B4D92633FD5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = AmanojakuDiary/Resources/AmanojakuDiary.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = AmanojakuDiary/Resources/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = hyouri;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "話したことを日記に書くため、マイクを使います。";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "話したことを端末上で文字にするため、音声認識を使います。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		56E07FC9D19E6DAE75CA0630 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		687DC5219E427DAF645371D9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = AmanojakuDiary;
+			};
+			name = Debug;
+		};
+		6AEED5F37D88C1E94951CC07 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = HyouriWidget/HyouriWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HyouriWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HYOURI_WIDGET_EXTENSION";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		857F821DEBC93D977474B7F9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = AmanojakuDiary;
+			};
+			name = Release;
+		};
+		95F43186C76C2A494B884D5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A01D15EE6685C54E92081D71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = HyouriWidget/HyouriWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = HyouriWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.p2hacks.amanojaku.widget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) HYOURI_WIDGET_EXTENSION";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04860607871004EEE343C2B3 /* Build configuration list for PBXNativeTarget "HyouriWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01D15EE6685C54E92081D71 /* Debug */,
+				6AEED5F37D88C1E94951CC07 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0D98E9940EDAC8C0E20A63E3 /* Build configuration list for PBXNativeTarget "AmanojakuDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				015A0CFAA2EAD4FA8F371C2D /* Debug */,
+				3F60A88EEFE75B4D92633FD5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5798DF63E61422D34A65FFFA /* Build configuration list for PBXProject "AmanojakuDiary" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95F43186C76C2A494B884D5A /* Debug */,
+				56E07FC9D19E6DAE75CA0630 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA042E171DD0309528565214 /* Build configuration list for PBXNativeTarget "AmanojakuDiaryUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				687DC5219E427DAF645371D9 /* Debug */,
+				857F821DEBC93D977474B7F9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		623DE0DC93E92F1C0C47806F /* XCLocalSwiftPackageReference "Packages/AmanojakuCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/AmanojakuCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A7EECA15E2FCBF603D484F5A /* AmanojakuCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AmanojakuCore;
+		};
+		C649D5D49D7E46E9538693AF /* AmanojakuCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AmanojakuCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E77F80058E41F3CB15652AE8 /* Project object */;
+}

@@ -1,0 +1,126 @@
+name: AmanojakuDiary
+options:
+  developmentLanguage: ja
+  deploymentTarget:
+    iOS: "26.0"
+packages:
+  AmanojakuCore:
+    path: Packages/AmanojakuCore
+settings:
+  base:
+    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "1.0"
+schemes:
+  AmanojakuDiary:
+    build:
+      targets:
+        AmanojakuDiary: all
+    test:
+      targets:
+        - AmanojakuDiaryUITests
+targets:
+  AmanojakuDiary:
+    type: application
+    platform: iOS
+    supportedDestinations: [iOS]
+    sources:
+      - path: AmanojakuDiary
+        excludes: [Resources]
+      - path: AmanojakuDiary/Resources/Fonts
+        buildPhase: resources
+      - path: AmanojakuDiary/Resources/PrivacyInfo.xcprivacy
+        buildPhase: resources
+    info:
+      path: AmanojakuDiary/Resources/Info.plist
+      properties:
+        BGTaskSchedulerPermittedIdentifiers:
+          - local.p2hacks.amanojaku.reply
+        UIBackgroundModes: [fetch]
+        ITSAppUsesNonExemptEncryption: false
+        # 日記の紙は縦に組んである。横にすると隣の日の紙がはみ出し、下が切れたので縦に固定する。
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        TodayWidgetAppGroup: group.local.p2hacks.amanojaku
+        CFBundleURLTypes:
+          - CFBundleURLName: local.p2hacks.amanojaku
+            CFBundleURLSchemes: [hyouri]
+        UIAppFonts:
+          - Newsreader-Variable.ttf
+          - ShipporiMincho-Regular.ttf
+          - ShipporiMincho-SemiBold.ttf
+    entitlements:
+      path: AmanojakuDiary/Resources/AmanojakuDiary.entitlements
+      properties:
+        com.apple.security.application-groups: [group.local.p2hacks.amanojaku]
+    dependencies:
+      - package: AmanojakuCore
+      - target: HyouriWidget
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.p2hacks.amanojaku
+        SWIFT_VERSION: "6.0"
+        DEVELOPMENT_TEAM: ""
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: hyouri
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.lifestyle
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSMicrophoneUsageDescription: 話したことを日記に書くため、マイクを使います。
+        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: 話したことを端末上で文字にするため、音声認識を使います。
+  HyouriWidget:
+    type: app-extension
+    platform: iOS
+    supportedDestinations: [iOS]
+    sources:
+      - path: HyouriWidget
+        excludes: [Info.plist]
+      - path: AmanojakuDiary/Services/TalkIntent.swift
+      - path: AmanojakuDiary/Design/DiaryDesign.swift
+      - path: AmanojakuDiary/Resources/Fonts
+        buildPhase: resources
+    info:
+      path: HyouriWidget/Info.plist
+      properties:
+        CFBundleDisplayName: hyouri
+        TodayWidgetAppGroup: group.local.p2hacks.amanojaku
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+        UIAppFonts:
+          - Newsreader-Variable.ttf
+          - ShipporiMincho-Regular.ttf
+          - ShipporiMincho-SemiBold.ttf
+    entitlements:
+      path: HyouriWidget/HyouriWidget.entitlements
+      properties:
+        com.apple.security.application-groups: [group.local.p2hacks.amanojaku]
+    dependencies:
+      - package: AmanojakuCore
+    settings:
+      base:
+        APPLICATION_EXTENSION_API_ONLY: YES
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: local.p2hacks.amanojaku.widget
+        SKIP_INSTALL: YES
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: NO
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) HYOURI_WIDGET_EXTENSION"
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1"
+  AmanojakuDiaryUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [AmanojakuDiaryUITests]
+    dependencies:
+      - target: AmanojakuDiary
+    settings:
+      base:
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: local.p2hacks.amanojaku.uitests
